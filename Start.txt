@@ -1,0 +1,50 @@
+HOW TO RUN JOBSCROLL (copy and paste, don't overthink it)
+
+STEP 1: Open Terminal.
+(Press Cmd+Space, type "Terminal", hit Enter.)
+
+STEP 2: Copy and paste this whole block, then hit Enter:
+
+cd ~/Desktop/JobScroll
+pip3 install -r requirements.txt
+
+Wait for it to finish. It'll print a bunch of stuff, that's normal.
+
+STEP 3: Copy and paste this, then hit Enter:
+
+python3 jobscroll.py
+
+A little camera preview window should pop up. That means it's working.
+
+STEP 4: To stop it, click the preview window and press "q". Or just close
+the Terminal window.
+
+------------------------------------------------------------
+
+IF STEP 3 GIVES YOU A "COMMAND NOT FOUND" ERROR
+
+You're probably not in the right folder. Copy and paste this first, then
+try Step 3 again:
+
+cd ~/Desktop/JobScroll
+
+------------------------------------------------------------
+
+IF DOUBLE-CLICKING Start.command DOESN'T WORK
+
+Skip it, just use Step 2 and Step 3 above instead in Terminal. That always
+works no matter what.
+
+If you really want the double-click to work, copy and paste this block
+into Terminal once, then try double-clicking Start.command again:
+
+cd ~/Desktop/JobScroll
+xattr -cr .
+chmod +x Start.command
+
+------------------------------------------------------------
+
+NEXT TIME YOU WANT TO RUN IT
+
+You already installed everything, so just do Step 1 and Step 3. Skip the
+pip3 install line, you only need that once.
